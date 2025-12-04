@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-82">
+<title>shakira isabel mebarak ripoll</title>
+<h1>Datos Personales y Orígenes</h1>
+​<h2>Nombre Completo</h2>
+ <p>Shakira Isabel Mebarak Ripoll.</p>
+​<h3>Nacimiento</h3>
+ <p>2 de febrero de 1977 en Barranquilla, Colombia.</p>
+​<h4>Ascendencia</h4>
+ <p>Es hija de William Mebarak Chadid (con ascendencia libanesa) y Nidia Ripoll (colombiana).</p>
+​<h5>Apodo</h5>
+ <p>Es conocida como la "Reina del Pop Latino".</p>
+ <h6>Carrera Musical y Legado</h6>
+​<h7>Inicios</h7>
+ <p>Empezó su carrera en 1991. Su primer éxito internacional llegó con el álbum Pies Descalzos (1995), con canciones como "Estoy Aquí" y "¿Dónde Estás Corazón?".
+​Salto al Mercado Anglosajón: Conquistó el mercado de habla inglesa con el álbum Laundry Service (2001), que incluía el éxito global "Whenever, Wherever".</p>
+​<h8>Éxito Global</h8>
+ <p>Es una de las artistas latinas con mayores ventas discográficas en la historia (más de 80 millones de álbumes y sencillos vendidos).</p>
+​<h9>Versatilidad</h9>
+ <p>Es conocida por su versatilidad vocal, su dominio de varios idiomas (es políglota, habla español, inglés, portugués, francés, entre otros) y por incorporar el baile del vientre en sus actuaciones.</p>
+​<h10>Éxitos Recientes</h10>
+ <p>En los últimos años ha lanzado temas muy populares y virales como "Monotonía" (con Ozuna), la "BZRP Music Session #53" (con Bizarrap) y "TQG" (con Karol G).</p>
+ </body>
+ </html>
+ 
+
